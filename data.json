@@ -1,0 +1,120 @@
+{
+    "design_system": {
+      "style": {
+        "theme": {
+          "background": {
+            "base": "#000000",
+            "secondary": "#111111",
+            "effects": ["gradient_dividers", "glow_accents"]
+          },
+          "colors": {
+            "text_primary": "#FFFFFF",
+            "text_secondary": "#AAAAAA",
+            "accent": "#A020F0",
+            "highlight": "#FF00FF"
+          },
+          "typography": {
+            "font_family": "Sans-serif, futuristic, bold",
+            "heading": {
+              "case": "uppercase",
+              "spacing": "0.05em",
+              "line_height": "1.2",
+              "sizes": {
+                "hero": "clamp(2.5rem, 6vw, 5rem)",
+                "section": "clamp(2rem, 4vw, 3rem)"
+              }
+            },
+            "body": {
+              "line_height": "1.5",
+              "size": "1rem"
+            }
+          }
+        },
+        "effects": {
+          "hover": "scale(1.05)",
+          "floating": "gentle up-down animation",
+          "glow": "neon lightning accents",
+          "transitions": {
+            "duration": "0.3s",
+            "easing": "ease-in-out"
+          }
+        }
+      },
+      "structure": {
+        "navigation": {
+          "alignment": "centered",
+          "style": "minimal uppercase links",
+          "extras": ["social_icons"]
+        },
+        "sections": {
+          "hero": {
+            "layout": "split - text left, visual right",
+            "elements": ["title", "subtitle", "cta_button", "floating_icons"],
+            "visuals": ["abstract graphics", "highlighted lightning effect"]
+          },
+          "about": {
+            "layout": "centered column",
+            "elements": ["title", "paragraph_text", "inline_service_list"],
+            "list_style": "icons + labels"
+          },
+          "portfolio": {
+            "layout": "3-column grid",
+            "item": {
+              "thumbnail": "image",
+              "overlay": "play_icon",
+              "hover": "zoom + overlay"
+            }
+          },
+          "testimonials": {
+            "layout": "3-column cards",
+            "card_style": {
+              "background": "solid_accent",
+              "text": "white_centered"
+            }
+          },
+          "contact": {
+            "layout": "inline_form + contact_info",
+            "divider": "rainbow_gradient_line",
+            "form_style": "dark_inputs + bright_accent_button"
+          }
+        }
+      },
+      "components": {
+        "buttons": {
+          "primary": {
+            "background": "#A020F0",
+            "text": "#FFFFFF",
+            "radius": "4px",
+            "hover": "brightness(1.2)"
+          }
+        },
+        "cards": {
+          "testimonial": {
+            "background": "#A020F0",
+            "text": "#FFFFFF",
+            "shadow": "0 4px 12px rgba(0,0,0,0.3)"
+          }
+        },
+        "icons": {
+          "style": "flat minimal",
+          "contexts": ["social_links", "floating_graphics"]
+        }
+      },
+      "layout_system": {
+        "grid": {
+          "columns": 12,
+          "gutter": "1.5rem",
+          "max_width": "1200px"
+        },
+        "alignment": {
+          "headings": "centered or left-aligned",
+          "text": "centered for about/testimonials, left for hero"
+        },
+        "spacing": {
+          "section_padding": "5rem 0",
+          "card_gap": "2rem"
+        }
+      }
+    }
+  }
+  
